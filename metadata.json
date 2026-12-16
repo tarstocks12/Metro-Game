@@ -1,0 +1,6 @@
+{
+  "name": "Metro Architect",
+  "description": "A minimalist tactical transit-network optimization game featuring octilinear metro routing, multi-hub commuter pathfinding, weekly engineering drafts, and live bottleneck analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
